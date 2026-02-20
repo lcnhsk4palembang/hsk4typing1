@@ -1,0 +1,2 @@
+# hsk4typing1
+LCN HSK4 TYPING KOSAKATA
